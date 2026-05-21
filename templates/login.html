@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Customer Login | NexaMart{% endblock %}
+
+{% block content %}
+<section class="login-layout">
+    <div class="login-copy">
+        <p class="eyebrow">Customer account</p>
+        <h1>Welcome back to NexaMart</h1>
+        <p>
+            This login screen is ready for future authentication integration. Later, it can connect to customer profiles, order history, and personalized recommendation sessions.
+        </p>
+    </div>
+
+    <form class="login-card">
+        <h2>Customer Login</h2>
+        <label for="email">Email address</label>
+        <input id="email" type="email" placeholder="customer@example.com">
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter password">
+
+        <button type="button">Login Coming Soon</button>
+        <p class="muted">Authentication will be integrated in a future phase.</p>
+    </form>
+</section>
+{% endblock %}

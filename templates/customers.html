@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Customers | NexaMart{% endblock %}
+
+{% block content %}
+<header class="page-header compact">
+    <p class="eyebrow">Customer records</p>
+    <h1>Customers</h1>
+    <p>Customers created from saved bills.</p>
+</header>
+
+<section class="table-card">
+    {% if customers %}
+    <table>
+        <thead>
+            <tr>
+                <th>User ID</th>
+                <th>Name</th>
+                <th>Phone</th>
+                <th>Email</th>
+                <th>Last Bill</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for customer in customers %}
+            <tr>
+                <td>{{ customer.user_id }}</td>
+                <td>{{ customer.customer_name }}</td>
+                <td>{{ customer.customer_phone or "N/A" }}</td>
+                <td>{{ customer.customer_email or "N/A" }}</td>
+                <td>{{ customer.last_bill_date }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p class="empty-state">No customers have been saved yet.</p>
+    {% endif %}
+</section>
+{% endblock %}

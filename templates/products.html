@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Products | NexaMart{% endblock %}
+
+{% block content %}
+<header class="page-header compact">
+    <p class="eyebrow">Store catalog</p>
+    <h1>Product Catalog</h1>
+    <p>Search, filter, and inspect stock before billing customers.</p>
+</header>
+
+<section class="catalog-filters">
+    <input id="catalog-search" type="search" placeholder="Search products, categories, or brands">
+    <select id="catalog-category">
+        <option value="">All Categories</option>
+        {% for category in categories %}
+        <option value="{{ category }}">{{ category }}</option>
+        {% endfor %}
+    </select>
+    <select id="catalog-brand">
+        <option value="">All Brands</option>
+        {% for brand in brands %}
+        <option value="{{ brand }}">{{ brand }}</option>
+        {% endfor %}
+    </select>
+</section>
+
+<div class="product-grid catalog-grid">
+    {% for product in products %}
+    <article
+        class="product-card catalog-card"
+        data-name="{{ product.name|lower }}"
+        data-category="{{ product.category|lower }}"
+        data-brand="{{ product.brand|lower }}"
+    >
+        <div class="product-topline">
+            <span>{{ product.category }}</span>
+            <strong>Rs. {{ "%.2f"|format(product.price) }}</strong>
+        </div>
+        <h3>{{ product.name }}</h3>
+        <p class="muted">{{ product.brand }}</p>
+        <p class="score">Stock: {{ product.stock }}</p>
+        <p class="muted">{{ product.description }}</p>
+        <div class="card-actions">
+            <a class="button-link" href="{{ url_for('billing') }}">Bill Product</a>
+            <a class="button-link secondary" href="{{ url_for('recommend_product', product_id=product.product_id) }}">Similar</a>
+        </div>
+    </article>
+    {% endfor %}
+</div>
+{% endblock %}

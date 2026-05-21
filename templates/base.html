@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}NexaMart Recommendations{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="{{ url_for('home') }}" aria-label="NexaMart home">
+            <span class="brand-logo">N</span>
+            <span class="brand-text">
+                <strong>NexaMart</strong>
+                <small>Smart Store</small>
+            </span>
+        </a>
+
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="{{ url_for('home') }}">Home</a>
+            <a href="{{ url_for('products_catalog') }}">Products</a>
+            <a href="{{ url_for('billing') }}">Billing</a>
+            <a href="{{ url_for('bills') }}">Bills</a>
+            <a href="{{ url_for('customers') }}">Customers</a>
+            <a href="{{ url_for('dashboard') }}">Dashboard</a>
+            <a href="{{ url_for('api_popular') }}">API</a>
+            <a class="login-button" href="{{ url_for('login') }}">Customer Login</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        {% block content %}{% endblock %}
+    </main>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

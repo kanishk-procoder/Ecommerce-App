@@ -1,0 +1,101 @@
+product_id,name,category,brand,price,stock,avg_rating,description
+1,Wireless Earbuds 1,Electronics,TechNova,3268.25,389,3.9,Wireless Earbuds by TechNova. High quality electronics product with excellent customer reviews.
+2,Wireless Earbuds 2,Electronics,UrbanFit,1270.41,62,4.5,Wireless Earbuds by UrbanFit. High quality electronics product with excellent customer reviews.
+3,Wireless Earbuds 3,Electronics,TechNova,4481.46,312,4.1,Wireless Earbuds by TechNova. High quality electronics product with excellent customer reviews.
+4,Wireless Earbuds 4,Electronics,StyleHub,342.03,129,4.3,Wireless Earbuds by StyleHub. High quality electronics product with excellent customer reviews.
+5,Bluetooth Speaker 1,Electronics,StyleHub,326.37,376,4.5,Bluetooth Speaker by StyleHub. High quality electronics product with excellent customer reviews.
+6,Bluetooth Speaker 2,Electronics,StyleHub,2814.72,239,4.4,Bluetooth Speaker by StyleHub. High quality electronics product with excellent customer reviews.
+7,Bluetooth Speaker 3,Electronics,TechNova,4084.27,398,4.7,Bluetooth Speaker by TechNova. High quality electronics product with excellent customer reviews.
+8,Bluetooth Speaker 4,Electronics,HomeEase,3550.07,152,3.7,Bluetooth Speaker by HomeEase. High quality electronics product with excellent customer reviews.
+9,Smart Watch 1,Electronics,HomeEase,4793.62,62,3.6,Smart Watch by HomeEase. High quality electronics product with excellent customer reviews.
+10,Smart Watch 2,Electronics,HomeEase,663.24,319,3.9,Smart Watch by HomeEase. High quality electronics product with excellent customer reviews.
+11,Smart Watch 3,Electronics,ReadWell,407.56,284,3.7,Smart Watch by ReadWell. High quality electronics product with excellent customer reviews.
+12,Smart Watch 4,Electronics,TechNova,4626.02,292,3.9,Smart Watch by TechNova. High quality electronics product with excellent customer reviews.
+13,Power Bank 1,Electronics,HomeEase,3216.47,305,3.8,Power Bank by HomeEase. High quality electronics product with excellent customer reviews.
+14,Power Bank 2,Electronics,UrbanFit,532.86,126,4.7,Power Bank by UrbanFit. High quality electronics product with excellent customer reviews.
+15,Power Bank 3,Electronics,StyleHub,4928.06,453,3.7,Power Bank by StyleHub. High quality electronics product with excellent customer reviews.
+16,Power Bank 4,Electronics,UrbanFit,1533.27,437,4.0,Power Bank by UrbanFit. High quality electronics product with excellent customer reviews.
+17,Gaming Mouse 1,Electronics,StyleHub,1975.87,353,3.9,Gaming Mouse by StyleHub. High quality electronics product with excellent customer reviews.
+18,Gaming Mouse 2,Electronics,UrbanFit,4694.94,46,4.4,Gaming Mouse by UrbanFit. High quality electronics product with excellent customer reviews.
+19,Gaming Mouse 3,Electronics,UrbanFit,1020.47,135,3.7,Gaming Mouse by UrbanFit. High quality electronics product with excellent customer reviews.
+20,Gaming Mouse 4,Electronics,UrbanFit,2020.39,362,4.3,Gaming Mouse by UrbanFit. High quality electronics product with excellent customer reviews.
+21,Python Programming 1,Books,TechNova,3485.15,127,4.7,Python Programming by TechNova. High quality books product with excellent customer reviews.
+22,Python Programming 2,Books,ReadWell,4063.22,147,3.6,Python Programming by ReadWell. High quality books product with excellent customer reviews.
+23,Python Programming 3,Books,GlowCare,4582.05,458,4.6,Python Programming by GlowCare. High quality books product with excellent customer reviews.
+24,Python Programming 4,Books,ReadWell,1219.61,212,4.8,Python Programming by ReadWell. High quality books product with excellent customer reviews.
+25,Data Science Handbook 1,Books,StyleHub,3284.69,145,3.7,Data Science Handbook by StyleHub. High quality books product with excellent customer reviews.
+26,Data Science Handbook 2,Books,GlowCare,3774.95,144,4.6,Data Science Handbook by GlowCare. High quality books product with excellent customer reviews.
+27,Data Science Handbook 3,Books,GlowCare,2255.48,214,4.0,Data Science Handbook by GlowCare. High quality books product with excellent customer reviews.
+28,Data Science Handbook 4,Books,StyleHub,4986.16,270,4.2,Data Science Handbook by StyleHub. High quality books product with excellent customer reviews.
+29,Machine Learning Basics 1,Books,TechNova,3826.75,88,4.4,Machine Learning Basics by TechNova. High quality books product with excellent customer reviews.
+30,Machine Learning Basics 2,Books,ReadWell,4000.98,315,3.6,Machine Learning Basics by ReadWell. High quality books product with excellent customer reviews.
+31,Machine Learning Basics 3,Books,ReadWell,2030.77,280,3.9,Machine Learning Basics by ReadWell. High quality books product with excellent customer reviews.
+32,Machine Learning Basics 4,Books,TechNova,2854.48,358,4.6,Machine Learning Basics by TechNova. High quality books product with excellent customer reviews.
+33,Algorithms Guide 1,Books,GlowCare,3471.21,394,3.9,Algorithms Guide by GlowCare. High quality books product with excellent customer reviews.
+34,Algorithms Guide 2,Books,TechNova,3275.62,160,4.2,Algorithms Guide by TechNova. High quality books product with excellent customer reviews.
+35,Algorithms Guide 3,Books,UrbanFit,2376.87,458,4.6,Algorithms Guide by UrbanFit. High quality books product with excellent customer reviews.
+36,Algorithms Guide 4,Books,StyleHub,4864.06,269,4.9,Algorithms Guide by StyleHub. High quality books product with excellent customer reviews.
+37,Cloud Computing 1,Books,HomeEase,4377.49,440,4.5,Cloud Computing by HomeEase. High quality books product with excellent customer reviews.
+38,Cloud Computing 2,Books,StyleHub,3122.06,201,4.6,Cloud Computing by StyleHub. High quality books product with excellent customer reviews.
+39,Cloud Computing 3,Books,GlowCare,2788.02,480,3.5,Cloud Computing by GlowCare. High quality books product with excellent customer reviews.
+40,Cloud Computing 4,Books,TechNova,1754.95,67,4.9,Cloud Computing by TechNova. High quality books product with excellent customer reviews.
+41,Casual T-Shirt 1,Fashion,HomeEase,4416.87,132,3.6,Casual T-Shirt by HomeEase. High quality fashion product with excellent customer reviews.
+42,Casual T-Shirt 2,Fashion,TechNova,4413.45,53,4.6,Casual T-Shirt by TechNova. High quality fashion product with excellent customer reviews.
+43,Casual T-Shirt 3,Fashion,GlowCare,4115.91,402,3.7,Casual T-Shirt by GlowCare. High quality fashion product with excellent customer reviews.
+44,Casual T-Shirt 4,Fashion,GlowCare,3365.8,94,3.9,Casual T-Shirt by GlowCare. High quality fashion product with excellent customer reviews.
+45,Denim Jeans 1,Fashion,ReadWell,4386.68,118,4.9,Denim Jeans by ReadWell. High quality fashion product with excellent customer reviews.
+46,Denim Jeans 2,Fashion,UrbanFit,3824.27,112,4.6,Denim Jeans by UrbanFit. High quality fashion product with excellent customer reviews.
+47,Denim Jeans 3,Fashion,UrbanFit,2114.16,342,4.1,Denim Jeans by UrbanFit. High quality fashion product with excellent customer reviews.
+48,Denim Jeans 4,Fashion,ReadWell,4517.15,71,3.9,Denim Jeans by ReadWell. High quality fashion product with excellent customer reviews.
+49,Running Shoes 1,Fashion,TechNova,506.32,311,4.3,Running Shoes by TechNova. High quality fashion product with excellent customer reviews.
+50,Running Shoes 2,Fashion,TechNova,3023.51,46,4.6,Running Shoes by TechNova. High quality fashion product with excellent customer reviews.
+51,Running Shoes 3,Fashion,TechNova,481.59,473,3.5,Running Shoes by TechNova. High quality fashion product with excellent customer reviews.
+52,Running Shoes 4,Fashion,GlowCare,1785.06,131,3.9,Running Shoes by GlowCare. High quality fashion product with excellent customer reviews.
+53,Leather Wallet 1,Fashion,GlowCare,2528.99,77,4.6,Leather Wallet by GlowCare. High quality fashion product with excellent customer reviews.
+54,Leather Wallet 2,Fashion,GlowCare,4434.44,252,3.9,Leather Wallet by GlowCare. High quality fashion product with excellent customer reviews.
+55,Leather Wallet 3,Fashion,ReadWell,2469.27,107,3.6,Leather Wallet by ReadWell. High quality fashion product with excellent customer reviews.
+56,Leather Wallet 4,Fashion,HomeEase,3362.12,226,4.1,Leather Wallet by HomeEase. High quality fashion product with excellent customer reviews.
+57,Sports Jacket 1,Fashion,TechNova,4345.42,354,4.5,Sports Jacket by TechNova. High quality fashion product with excellent customer reviews.
+58,Sports Jacket 2,Fashion,TechNova,3300.66,216,4.6,Sports Jacket by TechNova. High quality fashion product with excellent customer reviews.
+59,Sports Jacket 3,Fashion,TechNova,4041.84,137,3.8,Sports Jacket by TechNova. High quality fashion product with excellent customer reviews.
+60,Sports Jacket 4,Fashion,StyleHub,2773.17,226,3.8,Sports Jacket by StyleHub. High quality fashion product with excellent customer reviews.
+61,LED Desk Lamp 1,Home,TechNova,2419.61,236,4.7,LED Desk Lamp by TechNova. High quality home product with excellent customer reviews.
+62,LED Desk Lamp 2,Home,TechNova,4307.64,35,4.5,LED Desk Lamp by TechNova. High quality home product with excellent customer reviews.
+63,LED Desk Lamp 3,Home,TechNova,2793.82,57,4.9,LED Desk Lamp by TechNova. High quality home product with excellent customer reviews.
+64,LED Desk Lamp 4,Home,StyleHub,4272.74,218,4.2,LED Desk Lamp by StyleHub. High quality home product with excellent customer reviews.
+65,Storage Box 1,Home,ReadWell,1224.99,472,3.6,Storage Box by ReadWell. High quality home product with excellent customer reviews.
+66,Storage Box 2,Home,ReadWell,2018.07,145,4.9,Storage Box by ReadWell. High quality home product with excellent customer reviews.
+67,Storage Box 3,Home,HomeEase,3967.62,226,4.5,Storage Box by HomeEase. High quality home product with excellent customer reviews.
+68,Storage Box 4,Home,GlowCare,3705.43,348,4.6,Storage Box by GlowCare. High quality home product with excellent customer reviews.
+69,Vacuum Cleaner 1,Home,HomeEase,942.02,121,5.0,Vacuum Cleaner by HomeEase. High quality home product with excellent customer reviews.
+70,Vacuum Cleaner 2,Home,GlowCare,2979.07,41,4.6,Vacuum Cleaner by GlowCare. High quality home product with excellent customer reviews.
+71,Vacuum Cleaner 3,Home,GlowCare,473.39,254,4.3,Vacuum Cleaner by GlowCare. High quality home product with excellent customer reviews.
+72,Vacuum Cleaner 4,Home,StyleHub,4292.06,39,4.9,Vacuum Cleaner by StyleHub. High quality home product with excellent customer reviews.
+73,Wall Clock 1,Home,StyleHub,583.54,45,4.4,Wall Clock by StyleHub. High quality home product with excellent customer reviews.
+74,Wall Clock 2,Home,StyleHub,3440.02,216,3.7,Wall Clock by StyleHub. High quality home product with excellent customer reviews.
+75,Wall Clock 3,Home,StyleHub,4472.38,306,4.4,Wall Clock by StyleHub. High quality home product with excellent customer reviews.
+76,Wall Clock 4,Home,ReadWell,3172.03,346,4.4,Wall Clock by ReadWell. High quality home product with excellent customer reviews.
+77,Coffee Maker 1,Home,HomeEase,2708.36,114,4.5,Coffee Maker by HomeEase. High quality home product with excellent customer reviews.
+78,Coffee Maker 2,Home,HomeEase,1707.08,212,3.7,Coffee Maker by HomeEase. High quality home product with excellent customer reviews.
+79,Coffee Maker 3,Home,ReadWell,3297.4,171,4.9,Coffee Maker by ReadWell. High quality home product with excellent customer reviews.
+80,Coffee Maker 4,Home,TechNova,4690.52,244,4.4,Coffee Maker by TechNova. High quality home product with excellent customer reviews.
+81,Face Wash 1,Beauty,TechNova,2901.37,47,4.3,Face Wash by TechNova. High quality beauty product with excellent customer reviews.
+82,Face Wash 2,Beauty,StyleHub,2627.25,487,4.0,Face Wash by StyleHub. High quality beauty product with excellent customer reviews.
+83,Face Wash 3,Beauty,StyleHub,529.2,199,3.9,Face Wash by StyleHub. High quality beauty product with excellent customer reviews.
+84,Face Wash 4,Beauty,GlowCare,2302.29,370,4.0,Face Wash by GlowCare. High quality beauty product with excellent customer reviews.
+85,Moisturizer 1,Beauty,UrbanFit,4921.5,280,3.5,Moisturizer by UrbanFit. High quality beauty product with excellent customer reviews.
+86,Moisturizer 2,Beauty,HomeEase,4121.1,487,4.5,Moisturizer by HomeEase. High quality beauty product with excellent customer reviews.
+87,Moisturizer 3,Beauty,StyleHub,4705.86,145,3.7,Moisturizer by StyleHub. High quality beauty product with excellent customer reviews.
+88,Moisturizer 4,Beauty,GlowCare,712.77,89,3.9,Moisturizer by GlowCare. High quality beauty product with excellent customer reviews.
+89,Perfume 1,Beauty,UrbanFit,3102.18,185,3.8,Perfume by UrbanFit. High quality beauty product with excellent customer reviews.
+90,Perfume 2,Beauty,HomeEase,3243.34,268,4.2,Perfume by HomeEase. High quality beauty product with excellent customer reviews.
+91,Perfume 3,Beauty,TechNova,4544.62,57,4.5,Perfume by TechNova. High quality beauty product with excellent customer reviews.
+92,Perfume 4,Beauty,TechNova,4179.87,11,4.0,Perfume by TechNova. High quality beauty product with excellent customer reviews.
+93,Hair Dryer 1,Beauty,HomeEase,826.93,92,4.6,Hair Dryer by HomeEase. High quality beauty product with excellent customer reviews.
+94,Hair Dryer 2,Beauty,ReadWell,2847.07,297,3.5,Hair Dryer by ReadWell. High quality beauty product with excellent customer reviews.
+95,Hair Dryer 3,Beauty,UrbanFit,560.17,472,3.7,Hair Dryer by UrbanFit. High quality beauty product with excellent customer reviews.
+96,Hair Dryer 4,Beauty,HomeEase,371.94,308,4.3,Hair Dryer by HomeEase. High quality beauty product with excellent customer reviews.
+97,Sunscreen 1,Beauty,TechNova,2261.98,167,4.0,Sunscreen by TechNova. High quality beauty product with excellent customer reviews.
+98,Sunscreen 2,Beauty,TechNova,4677.82,470,4.0,Sunscreen by TechNova. High quality beauty product with excellent customer reviews.
+99,Sunscreen 3,Beauty,UrbanFit,3472.92,62,4.0,Sunscreen by UrbanFit. High quality beauty product with excellent customer reviews.
+100,Sunscreen 4,Beauty,ReadWell,2886.44,327,4.6,Sunscreen by ReadWell. High quality beauty product with excellent customer reviews.

@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}Billing | NexaMart{% endblock %}
+
+{% block content %}
+<section class="billing-layout">
+    <div>
+        <p class="eyebrow">Store checkout</p>
+        <h1>E-Billing System</h1>
+        <p class="hero-copy dark">
+            Create customer bills and store purchase records in raw data for future recommendation improvements.
+        </p>
+
+        <form id="billing-form" class="billing-card">
+            <div class="billing-fields">
+                <label>
+                    Customer Name
+                    <input id="billing-customer-name" type="text" placeholder="Walk-in Customer">
+                </label>
+                <label>
+                    User ID
+                    <input id="billing-user-id" type="number" min="0" placeholder="Example: 1">
+                </label>
+                <label>
+                    Phone
+                    <input id="billing-customer-phone" type="tel" placeholder="Customer phone">
+                </label>
+                <label>
+                    Email
+                    <input id="billing-customer-email" type="email" placeholder="customer@example.com">
+                </label>
+            </div>
+
+            <label class="billing-search">
+                Search Product
+                <input id="billing-product-search" type="search" placeholder="Search by product, category, or brand">
+                <span id="billing-search-count">{{ products|length }} products available</span>
+            </label>
+
+            <div class="billing-item-row">
+                <label>
+                    Product
+                    <select id="billing-product">
+                        {% for product in products %}
+                        <option
+                            value="{{ product.product_id }}"
+                            data-name="{{ product.name }}"
+                            data-category="{{ product.category }}"
+                            data-brand="{{ product.brand }}"
+                            data-price="{{ product.price }}"
+                            data-stock="{{ product.stock }}"
+                        >
+                            {{ product.name }} - Rs. {{ "%.2f"|format(product.price) }} - Stock {{ product.stock }}
+                        </option>
+                        {% endfor %}
+                    </select>
+                </label>
+                <label>
+                    Qty
+                    <input id="billing-quantity" type="number" min="1" value="1">
+                </label>
+                <button id="add-bill-item" type="button">Add Item</button>
+            </div>
+
+            <section class="addon-panel">
+                <div class="bill-preview-header">
+                    <h2>Recommended Add-ons</h2>
+                    <span>Upsell</span>
+                </div>
+                <div id="billing-addons" class="addon-list">
+                    <p class="muted">Select a product to see add-ons.</p>
+                </div>
+            </section>
+        </form>
+    </div>
+
+    <aside class="bill-preview">
+        <div class="bill-preview-header">
+            <h2>Current Bill</h2>
+            <span id="bill-count">0 items</span>
+        </div>
+
+        <div id="bill-items" class="bill-items">
+            <p class="muted">No items added yet.</p>
+        </div>
+
+        <div class="bill-totals">
+            <p><span>Subtotal</span><strong id="bill-subtotal">Rs. 0.00</strong></p>
+            <p><span>Tax 5%</span><strong id="bill-tax">Rs. 0.00</strong></p>
+            <p class="grand-total"><span>Total</span><strong id="bill-total">Rs. 0.00</strong></p>
+        </div>
+
+        <button id="save-bill" class="checkout-button" type="button">Save Bill</button>
+        <p id="billing-message" class="billing-message" role="status"></p>
+    </aside>
+</section>
+{% endblock %}

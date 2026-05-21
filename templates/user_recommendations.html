@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}User Recommendations | NexaMart{% endblock %}
+
+{% block content %}
+<a class="back-link" href="{{ url_for('home') }}">Back to dashboard</a>
+
+<header class="page-header compact">
+    <p class="eyebrow">Collaborative filtering</p>
+    <h1>Personalized Recommendations</h1>
+    <p>Recommendations for User ID: {{ user_id }}</p>
+</header>
+
+{% if recommendations %}
+<div class="product-grid">
+    {% for product in recommendations %}
+    <article class="product-card">
+        <div class="product-topline">
+            <span>{{ product.category }}</span>
+            <strong>Rs. {{ "%.2f"|format(product.price) }}</strong>
+        </div>
+        <h3>{{ product.name }}</h3>
+        <p class="muted">{{ product.brand }}</p>
+        <p class="score">Predicted Rating: {{ "%.2f"|format(product.predicted_rating) }}</p>
+        <div class="card-actions">
+            <a class="button-link" href="{{ url_for('recommend_product', product_id=product.product_id) }}">Similar</a>
+            <a class="button-link secondary" href="{{ url_for('recommend_purchase_product', product_id=product.product_id) }}">Bought Together</a>
+        </div>
+    </article>
+    {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">No personalized recommendations found for this user ID.</p>
+{% endif %}
+{% endblock %}

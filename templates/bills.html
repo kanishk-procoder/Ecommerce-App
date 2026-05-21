@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+
+{% block title %}Bill History | NexaMart{% endblock %}
+
+{% block content %}
+<header class="page-header compact">
+    <p class="eyebrow">Billing archive</p>
+    <h1>Bill History</h1>
+    <p>Review saved bills and print invoices.</p>
+</header>
+
+<section class="table-card">
+    {% if bills %}
+    <table>
+        <thead>
+            <tr>
+                <th>Bill ID</th>
+                <th>Customer</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Invoice</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for bill in bills %}
+            <tr>
+                <td>#{{ bill.bill_id }}</td>
+                <td>{{ bill.customer_name }}</td>
+                <td>{{ bill.bill_date }}</td>
+                <td>Rs. {{ "%.2f"|format(bill.grand_total) }}</td>
+                <td><a class="table-link" href="{{ url_for('bill_detail', bill_id=bill.bill_id) }}">View</a></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    {% else %}
+    <p class="empty-state">No bills have been saved yet.</p>
+    {% endif %}
+</section>
+{% endblock %}

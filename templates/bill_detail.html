@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Invoice | NexaMart{% endblock %}
+
+{% block content %}
+{% if bill %}
+<section class="invoice-card">
+    <div class="invoice-header">
+        <div>
+            <p class="eyebrow">Invoice</p>
+            <h1>NexaMart</h1>
+            <p class="muted">Smart Store Billing</p>
+        </div>
+        <div>
+            <strong>Bill #{{ bill.bill_id }}</strong>
+            <span>{{ bill.bill_date }}</span>
+        </div>
+    </div>
+
+    <div class="invoice-customer">
+        <p><strong>Customer:</strong> {{ bill.customer_name }}</p>
+        <p><strong>User ID:</strong> {{ bill.user_id }}</p>
+        <p><strong>Phone:</strong> {{ bill.customer_phone or "N/A" }}</p>
+        <p><strong>Email:</strong> {{ bill.customer_email or "N/A" }}</p>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Qty</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for item in items %}
+            <tr>
+                <td>{{ item.product_name }}</td>
+                <td>{{ item.quantity }}</td>
+                <td>Rs. {{ "%.2f"|format(item.unit_price) }}</td>
+                <td>Rs. {{ "%.2f"|format(item.line_total) }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <div class="invoice-totals">
+        <p><span>Subtotal</span><strong>Rs. {{ "%.2f"|format(bill.subtotal) }}</strong></p>
+        <p><span>Tax</span><strong>Rs. {{ "%.2f"|format(bill.tax) }}</strong></p>
+        <p><span>Grand Total</span><strong>Rs. {{ "%.2f"|format(bill.grand_total) }}</strong></p>
+    </div>
+
+    <button class="checkout-button print-button" type="button" onclick="window.print()">Print Invoice</button>
+</section>
+{% else %}
+<p class="empty-state">Bill not found.</p>
+{% endif %}
+{% endblock %}

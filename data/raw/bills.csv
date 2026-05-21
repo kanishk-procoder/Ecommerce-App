@@ -1,0 +1,2 @@
+bill_id,user_id,customer_name,bill_date,subtotal,tax,grand_total
+1,101,kanis,2026-05-20,16712.63,835.63,17548.26

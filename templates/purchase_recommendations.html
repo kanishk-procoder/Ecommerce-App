@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block title %}Bought Together | NexaMart{% endblock %}
+
+{% block content %}
+<a class="back-link" href="{{ url_for('home') }}">Back to dashboard</a>
+
+<header class="page-header compact">
+    <p class="eyebrow">Purchase behavior</p>
+    <h1>Frequently Bought Together</h1>
+    <p>Purchase-based recommendations for Product ID: {{ product_id }}</p>
+</header>
+
+{% if recommendations %}
+<div class="product-grid">
+    {% for product in recommendations %}
+    <article class="product-card">
+        <div class="product-topline">
+            <span>{{ product.category }}</span>
+            <strong>Rs. {{ "%.2f"|format(product.price) }}</strong>
+        </div>
+        <h3>{{ product.name }}</h3>
+        <p class="muted">{{ product.brand }}</p>
+        <div class="metric-row">
+            <span>{{ product.co_purchase_count }} co-purchases</span>
+            <span>{{ product.total_quantity }} units</span>
+        </div>
+        <p class="score">Purchase Score: {{ "%.2f"|format(product.purchase_score) }}</p>
+        <div class="card-actions">
+            <a class="button-link" href="{{ url_for('recommend_product', product_id=product.product_id) }}">Similar</a>
+            <a class="button-link secondary" href="{{ url_for('recommend_hybrid', product_id=product.product_id) }}">Hybrid</a>
+        </div>
+    </article>
+    {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">No purchase-based recommendations found for this product ID.</p>
+{% endif %}
+{% endblock %}
