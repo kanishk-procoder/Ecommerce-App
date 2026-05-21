@@ -10,7 +10,9 @@ This Flask project recommends e-commerce products using four approaches:
 
 ## Dataset
 
-Place cleaned CSV files in `data/cleaned/`.
+Datasets used in this project are created by ChatGPT to explore the project.
+Raw data is placed in `data/raw/`.
+Cleaned data is placed in `data/cleaned/`.
 
 Expected files:
 
@@ -24,10 +26,10 @@ orders.csv
 Current dataset size:
 
 ```text
-products.csv  : 100 products
-users.csv     : 500 users
-ratings.csv   : 10,000 ratings
-orders.csv    : 3,000 orders
+products.csv  : 100+ products
+users.csv     : 500+ users
+ratings.csv   : 10,000+ ratings
+orders.csv    : 3,000+ orders
 ```
 
 ## Project Structure
@@ -90,6 +92,16 @@ http://localhost:5000/
 /recommend/hybrid?user_id=1&product_id=1
 ```
 
+## CURRENTLY WORKING ON
+I am trying to develop
+```text
+1. Customer Login
+2. Admin page
+3. billing system
+4. inventory management
+5. recommendation during billing of products.
+```
+
 ## UI Theme
 
 The app uses a modern storefront theme with:
@@ -126,17 +138,3 @@ bill_items.csv   Product-level bill item details
 ```
 
 Each billed product is appended to `orders.csv`, so future recommendation models can learn from real store purchases.
-
-## Verify Project
-
-Run:
-
-```bash
-.venv\Scripts\python.exe scripts\verify_project.py
-```
-
-Expected final line:
-
-```text
-Project verification completed successfully
-```
